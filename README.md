@@ -77,7 +77,6 @@ I care about systems that are not just clever, but **interpretable, reliable, an
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&perline=10" alt="Frontend" />
   </a>
-  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" height="48" />
 </p>
 
 #### &nbsp;&nbsp;⚙️ &nbsp;Backend & APIs
@@ -85,8 +84,6 @@ I care about systems that are not just clever, but **interpretable, reliable, an
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs&perline=10" alt="Backend" />
   </a>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" height="48" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" height="48" />
 </p>
 
 #### &nbsp;&nbsp;🗃️ &nbsp;Databases
@@ -94,7 +91,6 @@ I care about systems that are not just clever, but **interpretable, reliable, an
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,redis,firebase&perline=10" alt="Databases" />
   </a>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logo=databricks&logoColor=white" alt="ChromaDB" height="48" />
 </p>
 
 #### &nbsp;&nbsp;🧰 &nbsp;DevOps & Tooling
@@ -102,7 +98,6 @@ I care about systems that are not just clever, but **interpretable, reliable, an
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=docker,githubactions,git,netlify,figma&perline=10" alt="DevOps & Tooling" />
   </a>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render" height="48" />
 </p>
 
 <br />
