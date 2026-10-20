@@ -20,7 +20,7 @@
   <a href="https://www.linkedin.com/in/kavindu-mihiranga-35a28a276"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/WWKMihiranga"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.kavindumihiranga.com"><img src="https://img.shields.io/badge/Portfolio-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=WWKMihiranga&label=Profile%20views&color=7B2CBF&style=for-the-badge" alt="Profile views" />
+  <!-- <img src="https://komarev.com/ghpvc/?username=WWKMihiranga&label=Profile%20views&color=7B2CBF&style=for-the-badge" alt="Profile views" /> -->
 </p>
 
 <br />
