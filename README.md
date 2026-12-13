@@ -67,8 +67,8 @@ I care about systems that are not just clever, but **reliable, well-tested, and 
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=10" alt="ML & AI" />
   </a>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" height="48" />
-  <img src="https://img.shields.io/badge/LangGraph-0A2540?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" height="48" />
+  <img src="HuggingFace-Dark.svg" alt="Hugging Face" height="48" />
+  <img src="LangGraph-Dark.svg" alt="LangGraph" height="48" />
 </p>
 
 #### &nbsp;&nbsp;🌐 &nbsp;Frontend
