@@ -11,7 +11,7 @@
 <!-- ✨ TYPING ANIMATION -->
 <p align="center">
   <a href="https://github.com/WWKMihiranga">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B388FF&center=true&vCenter=true&width=620&lines=First-Class+CS+graduate+%40+University+of+Westminster;Building+full-stack+apps+in+Java+and+TypeScript;Shipping+them+with+Docker%2C+Kubernetes+%26+CI%2FCD;Casting+spells+with+Spring+Boot%2C+Next.js+%26+GitHub+Actions;Not+your+typical+vibe+coder;I+actually+read+the+docs+%F0%9F%98%8C" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=B388FF&center=true&vCenter=true&width=900&lines=First-Class+CS+graduate+%40+University+of+Westminster;Building+full-stack+apps+in+Java+and+TypeScript;Shipping+them+with+Docker%2C+Kubernetes+%26+CI%2FCD;Casting+spells+with+Spring+Boot%2C+Next.js+%26+GitHub+Actions;Not+your+typical+vibe+coder;I+actually+read+the+docs+%F0%9F%98%8C" alt="Typing SVG" />
   </a>
 </p>
 
